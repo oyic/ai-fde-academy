@@ -67,7 +67,7 @@ export const LESSONS: LessonMeta[] = [
     estimatedMinutes: 30,
     labSummary: "Compare fixed-size, semantic, and markdown-header chunking on technical docs",
     fdeSummary: "Why pure vector search misses exact SKU codes, error codes, and policy IDs",
-    isImplemented: false,
+    isImplemented: true,
   },
   {
     id: "2.2",
@@ -77,7 +77,7 @@ export const LESSONS: LessonMeta[] = [
     estimatedMinutes: 30,
     labSummary: "Simulate query-time metadata filtering across roles to prove zero cross-tenant leakage",
     fdeSummary: "Auditing a customer's SharePoint/Drive folder before indexing",
-    isImplemented: false,
+    isImplemented: true,
   },
   {
     id: "2.3",
@@ -87,7 +87,7 @@ export const LESSONS: LessonMeta[] = [
     estimatedMinutes: 25,
     labSummary: "Validate LLM-generated SQL against a read-only schema allowlist",
     fdeSummary: "Stale records and renamed columns breaking an executive Q&A bot",
-    isImplemented: false,
+    isImplemented: true,
   },
   {
     id: "3.1",
@@ -97,7 +97,7 @@ export const LESSONS: LessonMeta[] = [
     estimatedMinutes: 30,
     labSummary: "Step through a bounded tool-calling state machine with max iterations and timeouts",
     fdeSummary: "Preventing infinite retry loops when a third-party webhook returns HTTP 429",
-    isImplemented: false,
+    isImplemented: true,
   },
   {
     id: "3.2",
@@ -107,7 +107,7 @@ export const LESSONS: LessonMeta[] = [
     estimatedMinutes: 30,
     labSummary: "Build an approval queue for high-impact write actions with idempotency keys",
     fdeSummary: "Designing safe blast-radius limits for a customer support triage agent",
-    isImplemented: false,
+    isImplemented: true,
   },
   {
     id: "3.3",
@@ -117,7 +117,7 @@ export const LESSONS: LessonMeta[] = [
     estimatedMinutes: 25,
     labSummary: "Map webhook payloads, signature verification, and least-privilege OAuth scopes",
     fdeSummary: "Working around a client API with no sandbox environment and strict rate limits",
-    isImplemented: false,
+    isImplemented: true,
   },
   {
     id: "4.1",
@@ -127,7 +127,7 @@ export const LESSONS: LessonMeta[] = [
     estimatedMinutes: 35,
     labSummary: "Author a 10-case eval suite and run pass/fail diffing between Prompt v1 and v2",
     fdeSummary: "Proving to a skeptical VP that a model upgrade didn't regress accuracy",
-    isImplemented: false,
+    isImplemented: true,
   },
   {
     id: "4.2",
@@ -137,7 +137,7 @@ export const LESSONS: LessonMeta[] = [
     estimatedMinutes: 30,
     labSummary: "Test red-team payloads against a defense pipeline with XML delimiters and scrubbers",
     fdeSummary: "Untrusted user email content attempting to trigger an internal tool call",
-    isImplemented: false,
+    isImplemented: true,
   },
   {
     id: "4.3",
@@ -147,7 +147,7 @@ export const LESSONS: LessonMeta[] = [
     estimatedMinutes: 25,
     labSummary: "Inspect a mock execution trace waterfall and flag bottlenecks",
     fdeSummary: "Debugging a sudden 3x latency spike in production without breaking the SLA",
-    isImplemented: false,
+    isImplemented: true,
   },
   {
     id: "5.1",
@@ -157,7 +157,7 @@ export const LESSONS: LessonMeta[] = [
     estimatedMinutes: 25,
     labSummary: "Route requests across model tiers and calculate monthly savings at 100k req/day",
     fdeSummary: "Cutting a client's AI inference bill by 60% while holding accuracy steady",
-    isImplemented: false,
+    isImplemented: true,
   },
   {
     id: "5.2",
@@ -167,7 +167,7 @@ export const LESSONS: LessonMeta[] = [
     estimatedMinutes: 30,
     labSummary: "Generate a pilot readout report with baseline vs current accuracy and rollback plan",
     fdeSummary: "Navigating a customer handover when their internal team lacks AI engineering experience",
-    isImplemented: false,
+    isImplemented: true,
   },
   {
     id: "5.3",
@@ -177,7 +177,7 @@ export const LESSONS: LessonMeta[] = [
     estimatedMinutes: 25,
     labSummary: "Convert 3 custom customer patches into a reusable module spec with feature flags",
     fdeSummary: "Pushing back on one-off bespoke code that threatens long-term maintainability",
-    isImplemented: false,
+    isImplemented: true,
   },
 ];
 

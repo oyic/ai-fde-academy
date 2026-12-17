@@ -30,8 +30,9 @@ export function DashboardView() {
   const completedCount = completedSet.size;
   const overallPct = Math.round((completedCount / totalLessons) * 100);
 
-  const stage1Lessons = getLessonsForStage(1);
-  const stage1Done = stage1Lessons.filter((l) => completedSet.has(l.id)).length;
+  const stagesCompleted = STAGES.filter((s) =>
+    getLessonsForStage(s.id).every((l) => completedSet.has(l.id))
+  ).length;
 
   const quizEntries = Object.values(progress.quizResults);
   const totalQuestions = quizEntries.reduce((sum, q) => sum + q.total, 0);
@@ -119,14 +120,14 @@ export function DashboardView() {
 
         <div className="rounded-xl border border-slate-800 bg-[#0f1624] p-4">
           <div className="flex items-center justify-between text-xs text-slate-400">
-            <span>Stage 1 Active Module</span>
+            <span>Stages Completed</span>
             <CheckCircle2 className="h-4 w-4 text-emerald-400" />
           </div>
           <div className="mt-2 font-mono text-2xl font-bold text-white">
-            {isLoading ? "—" : `${stage1Done}/${stage1Lessons.length}`}
+            {isLoading ? "—" : `${stagesCompleted}/${STAGES.length}`}
           </div>
           <div className="mt-1 font-mono text-xs text-slate-500">
-            Foundations &amp; Discovery
+            All 15 lessons unlocked
           </div>
         </div>
 

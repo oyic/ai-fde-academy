@@ -23,6 +23,18 @@ import { MasteryQuiz } from "./MasteryQuiz";
 import { Lab11TokenSampling } from "./labs/Lab11TokenSampling";
 import { Lab12StructuredOutputs } from "./labs/Lab12StructuredOutputs";
 import { Lab13WorkflowDossier } from "./labs/Lab13WorkflowDossier";
+import { Lab21ChunkingHybrid } from "./labs/Lab21ChunkingHybrid";
+import { Lab22PermissionRag } from "./labs/Lab22PermissionRag";
+import { Lab23SqlGrounding } from "./labs/Lab23SqlGrounding";
+import { Lab31ToolLoop } from "./labs/Lab31ToolLoop";
+import { Lab32HitlApproval } from "./labs/Lab32HitlApproval";
+import { Lab33WebhooksAuth } from "./labs/Lab33WebhooksAuth";
+import { Lab41EvalSuite } from "./labs/Lab41EvalSuite";
+import { Lab42Guardrails } from "./labs/Lab42Guardrails";
+import { Lab43TraceWaterfall } from "./labs/Lab43TraceWaterfall";
+import { Lab51ModelTiering } from "./labs/Lab51ModelTiering";
+import { Lab52PilotReadout } from "./labs/Lab52PilotReadout";
+import { Lab53CoreProductLoop } from "./labs/Lab53CoreProductLoop";
 
 type WorkbenchTab = "lab" | "fde" | "quiz";
 
@@ -34,6 +46,30 @@ function renderLab(lessonId: string) {
       return <Lab12StructuredOutputs lessonId={lessonId} />;
     case "1.3":
       return <Lab13WorkflowDossier lessonId={lessonId} />;
+    case "2.1":
+      return <Lab21ChunkingHybrid lessonId={lessonId} />;
+    case "2.2":
+      return <Lab22PermissionRag lessonId={lessonId} />;
+    case "2.3":
+      return <Lab23SqlGrounding lessonId={lessonId} />;
+    case "3.1":
+      return <Lab31ToolLoop lessonId={lessonId} />;
+    case "3.2":
+      return <Lab32HitlApproval lessonId={lessonId} />;
+    case "3.3":
+      return <Lab33WebhooksAuth lessonId={lessonId} />;
+    case "4.1":
+      return <Lab41EvalSuite lessonId={lessonId} />;
+    case "4.2":
+      return <Lab42Guardrails lessonId={lessonId} />;
+    case "4.3":
+      return <Lab43TraceWaterfall lessonId={lessonId} />;
+    case "5.1":
+      return <Lab51ModelTiering lessonId={lessonId} />;
+    case "5.2":
+      return <Lab52PilotReadout lessonId={lessonId} />;
+    case "5.3":
+      return <Lab53CoreProductLoop lessonId={lessonId} />;
     default:
       return null;
   }
